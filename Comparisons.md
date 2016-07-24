@@ -9,5 +9,6 @@ Failsafe is intended to be lightweight and to blend as seamlessly into your code
 * Failsafe circuit breakers support execution timeouts and configurable success thresholds (Hystrix only performs a single execution when in half-open state to determine whether to close a circuit).
 * Failsafe circuit breakers can be shared across different executions against the same component (such as a web service), so that if a failure occurs, all executions against that component will be halted by the circuit breaker.
 * Failsafe circuit breakers can be used and operated as [standalone](https://github.com/jhalterman/failsafe#standalone-usage) constructs.
+* Both Failsafe and Hystrix support execution fallbacks
 
 Reference: https://github.com/Netflix/Hystrix/wiki/How-it-Works
