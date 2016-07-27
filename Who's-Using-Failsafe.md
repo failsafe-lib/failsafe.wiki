@@ -1,3 +1,3 @@
-If your company is using Failsafe, leave a note here to let us know!
+If your company is using and enjoying Failsafe, edit this page and let us know!
 
 * [HPE](https://www.hpe.com)
