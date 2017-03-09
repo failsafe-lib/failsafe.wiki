@@ -6,5 +6,6 @@
 * [LendingClub](https://www.lendingclub.com/) in its [MacGyver](https://github.com/LendingClub/macgyver) Dev-Ops Multi-Tool
 * [Serverless](https://serverless.com/)
 * [TouchTunes](http://touchtunes.com/) uses Failsafe in its backend messaging infrastructure.
+* [Zalando](https://tech.zalando.com/)
 
 If your company is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
