@@ -5,7 +5,7 @@
 * [Distributed Data Framework](http://codice.org/ddf/)
 * [Electric Cloud](https://electric-cloud.com/)
 * [GRyCAP](http://www.grycap.upv.es)
-* [HPE](https://www.hpe.com)
+* [Hewlett Packard Enterprise](https://www.hpe.com)
 * [Intuit](https://www.intuit.com/)
 * [LeanCloud](https://leancloud.cn)
 * [LendingClub](https://www.lendingclub.com/) 
