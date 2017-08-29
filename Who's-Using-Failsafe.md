@@ -1,12 +1,23 @@
-* [Allegro Tech](http://allegro.tech/open-source/) uses Failsafe in its [Hermes](http://hermes.allegro.tech/) message broker
+* [Allegro Tech](http://allegro.tech/open-source/)
+* [CloudWise](http://www.cloudwise.com)
 * [Didi Chuxing](http://www.xiaojukeji.com/)
+* [Dog AI](https://dog.ai)
 * [Distributed Data Framework](http://codice.org/ddf/)
 * [Electric Cloud](https://electric-cloud.com/)
-* [HPE](https://www.hpe.com) uses Failsafe in its [Helion Eucalyptus](http://www8.hp.com/us/en/cloud/helion-eucalyptus-overview.html) hybrid cloud
-* [LeanCloud](https://leancloud.cn) is using Failsafe in its backend of messaging services
-* [LendingClub](https://www.lendingclub.com/) in its [MacGyver](https://github.com/LendingClub/macgyver) Dev-Ops Multi-Tool
+* [GRyCAP](http://www.grycap.upv.es)
+* [HPE](https://www.hpe.com)
+* [Intuit](https://www.intuit.com/)
+* [LeanCloud](https://leancloud.cn)
+* [LendingClub](https://www.lendingclub.com/) 
+* [Nuxeo](http://www.nuxeo.com)
+* [OneOps](http://oneops.com)
+* [Paradoxical](http://paradoxical.io/)
 * [Serverless](https://serverless.com/)
-* [TouchTunes](http://touchtunes.com/) uses Failsafe in its backend messaging infrastructure.
+* [Spinnaker CloudDriver](https://github.com/spinnaker/clouddriver)
+* [TouchTunes](http://touchtunes.com/)
+* [Treasure Data](https://www.treasuredata.com/)
+* [Workshare](https://www.workshare.com/)
 * [Zalando](https://tech.zalando.com/)
+* [Zanata](http://zanata.org/)
 
 If your company is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
