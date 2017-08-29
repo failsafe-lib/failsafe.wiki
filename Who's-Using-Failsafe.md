@@ -13,7 +13,7 @@
 * [OneOps](http://oneops.com)
 * [Paradoxical](http://paradoxical.io/)
 * [Serverless](https://serverless.com/)
-* [Spinnaker CloudDriver](https://github.com/spinnaker/clouddriver)
+* [Spinnaker](https://www.spinnaker.io/)
 * [TouchTunes](http://touchtunes.com/)
 * [Treasure Data](https://www.treasuredata.com/)
 * [Workshare](https://www.workshare.com/)
