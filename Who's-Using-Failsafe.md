@@ -4,6 +4,7 @@
 * [Dog AI](https://dog.ai)
 * [Distributed Data Framework](http://codice.org/ddf/)
 * [Electric Cloud](https://electric-cloud.com/)
+* [Groupon](https://www.groupon.com/)
 * [GRyCAP](http://www.grycap.upv.es)
 * [Hewlett Packard Enterprise](https://www.hpe.com)
 * [Intuit](https://www.intuit.com/)
