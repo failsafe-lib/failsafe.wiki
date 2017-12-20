@@ -12,7 +12,7 @@
 * [LendingClub](https://www.lendingclub.com/) 
 * [Nuxeo](http://www.nuxeo.com)
 * [OneOps](http://oneops.com)
-* [Opentable] (http://www.opentable.com)
+* [Opentable](www.opentable.com)
 * [Paradoxical](http://paradoxical.io/)
 * [Sailthru](http://www.sailthru.com/)
 * [Serverless](https://serverless.com/)
