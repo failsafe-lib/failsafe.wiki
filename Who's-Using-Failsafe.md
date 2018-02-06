@@ -17,6 +17,7 @@
 * [Sailthru](http://www.sailthru.com/)
 * [Serverless](https://serverless.com/)
 * [Spinnaker](https://www.spinnaker.io/)
+* [StubbornJava](https://www.stubbornjava.com/)
 * [TouchTunes](http://touchtunes.com/)
 * [Treasure Data](https://www.treasuredata.com/)
 * [Workshare](https://www.workshare.com/)
