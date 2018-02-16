@@ -14,6 +14,7 @@
 * [OneOps](http://oneops.com)
 * [Opentable](www.opentable.com)
 * [Paradoxical](http://paradoxical.io/)
+* [Paychex Inc.](https://www.paychex.com/)
 * [Sailthru](http://www.sailthru.com/)
 * [Serverless](https://serverless.com/)
 * [Spinnaker](https://www.spinnaker.io/)
