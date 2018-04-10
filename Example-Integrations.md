@@ -4,3 +4,5 @@ Failsafe was designed to integrate nicely with existing libraries. Here are some
 * [Netty](https://github.com/jhalterman/failsafe/blob/master/src/test/java/net/jodah/failsafe/examples/NettyExample.java)
 * [RxJava](https://github.com/jhalterman/failsafe/blob/master/src/test/java/net/jodah/failsafe/examples/RxJavaExample.java)
 * [Vert.x](https://github.com/jhalterman/failsafe/blob/master/src/test/java/net/jodah/failsafe/examples/VertxExample.java)
+* [Circuit Breaker Operator based on RxJava2](https://github.com/venth/failsafe-rxjava2)
+* [Circuit Breaker Operator based on Spring Reactor](https://github.com/venth/failsafe-reactor)
