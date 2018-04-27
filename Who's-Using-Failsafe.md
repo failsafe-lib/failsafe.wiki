@@ -15,6 +15,7 @@
 * [Opentable](www.opentable.com)
 * [Paradoxical](http://paradoxical.io/)
 * [Paychex Inc.](https://www.paychex.com/)
+* [Rally Health](https://www.rallyhealth.com/)
 * [Sailthru](http://www.sailthru.com/)
 * [Serverless](https://serverless.com/)
 * [Spinnaker](https://www.spinnaker.io/)
