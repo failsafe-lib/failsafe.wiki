@@ -10,6 +10,7 @@
 * [Intuit](https://www.intuit.com/)
 * [LeanCloud](https://leancloud.cn)
 * [LendingClub](https://www.lendingclub.com/) 
+* [Logz.io](https://logz.io/)
 * [Nuxeo](http://www.nuxeo.com)
 * [OneOps](http://oneops.com)
 * [Opentable](www.opentable.com)
@@ -26,5 +27,4 @@
 * [Workshare](https://www.workshare.com/)
 * [Zalando](https://tech.zalando.com/)
 * [Zanata](http://zanata.org/)
-
 If your company is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
