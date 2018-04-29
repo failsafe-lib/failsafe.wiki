@@ -27,4 +27,5 @@
 * [Workshare](https://www.workshare.com/)
 * [Zalando](https://tech.zalando.com/)
 * [Zanata](http://zanata.org/)
+
 If your company is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
