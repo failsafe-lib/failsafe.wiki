@@ -24,6 +24,7 @@
 * [StubbornJava](https://www.stubbornjava.com/)
 * [TouchTunes](http://touchtunes.com/)
 * [Treasure Data](https://www.treasuredata.com/)
+* [Turnitin](http://turnitin.com/)
 * [Workshare](https://www.workshare.com/)
 * [Zalando](https://tech.zalando.com/)
 * [Zanata](http://zanata.org/)
