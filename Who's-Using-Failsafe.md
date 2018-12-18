@@ -27,6 +27,7 @@
 * [TouchTunes](http://touchtunes.com/)
 * [Treasure Data](https://www.treasuredata.com/)
 * [Turnitin](http://turnitin.com/)
+* [Vector](https://withvector.com)
 * [Workshare](https://www.workshare.com/)
 * [Zalando](https://tech.zalando.com/)
 * [Zanata](http://zanata.org/)
