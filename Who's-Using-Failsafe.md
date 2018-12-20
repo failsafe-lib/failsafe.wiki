@@ -30,7 +30,7 @@
 * [Groupon](https://www.groupon.com/)
 * [GRyCAP](http://www.grycap.upv.es)
 * [Hewlett Packard Enterprise](https://www.hpe.com)
-* [HubSpot(http://product.hubspot.com/)
+* [HubSpot](http://product.hubspot.com/)
 * [Intuit](https://www.intuit.com/)
 * [LeanCloud](https://leancloud.cn)
 * [LendingClub](https://www.lendingclub.com/) 
