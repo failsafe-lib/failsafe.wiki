@@ -1,6 +1,19 @@
-# Companies
+# Projects
+
+* [Apache Samza](https://github.com/apache/samza)
+* [Distributed Data Framework](http://codice.org/ddf/)
+* [Divolte Collector](https://divolte.io/)
+* [Eclipse MicroProfile](https://microprofile.io/)
+* [IBM OpenLiberty](https://openliberty.io/)
+* [Netflix Spinnaker](https://www.spinnaker.io/)
+* [Oracle Helidon](https://helidon.io)
+* [Testify](http://testifyproject.org)
+
+# Companies / Organizations
 
 * [Allegro Tech](http://allegro.tech/open-source/)
+* [Atomist](atomist.com)
+* [Automation Academy](https://automationacademy.com)
 * [CloudWise](http://www.cloudwise.com)
 * [Didi Chuxing](http://www.xiaojukeji.com/)
 * [Dog AI](https://dog.ai)
@@ -13,9 +26,12 @@
 * [LeanCloud](https://leancloud.cn)
 * [LendingClub](https://www.lendingclub.com/) 
 * [Logz.io](https://logz.io/)
+* [Metatron](https://metatron.app/)
 * [Nuxeo](http://www.nuxeo.com)
+* [UK ONS](https://www.ons.gov.uk/)
 * [OneOps](http://oneops.com)
 * [Opentable](www.opentable.com)
+* [Oracle](https://www.oracle.com/)
 * [Paradoxical](http://paradoxical.io/)
 * [Pivotal](https://pivotal.io/)
 * [Paychex Inc.](https://www.paychex.com/)
@@ -28,15 +44,9 @@
 * [Treasure Data](https://www.treasuredata.com/)
 * [Turnitin](http://turnitin.com/)
 * [Vector](https://withvector.com)
+* [Wisetime](https://wisetime.io/)
 * [Workshare](https://www.workshare.com/)
 * [Zalando](https://tech.zalando.com/)
 * [Zanata](http://zanata.org/)
-
-# Projects
-
-* [Distributed Data Framework](http://codice.org/ddf/)
-* [Eclipse MicroProfile](https://microprofile.io/)
-* [IBM OpenLiberty](https://openliberty.io/)
-* [Spinnaker](https://www.spinnaker.io/)
 
 If your company or project is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
