@@ -35,8 +35,8 @@
 # Projects
 
 * [Distributed Data Framework](http://codice.org/ddf/)
-* [MicroProfile Project](https://microprofile.io/)
-* [OpenLiberty](https://openliberty.io/)
+* [Eclipse MicroProfile](https://microprofile.io/)
+* [IBM OpenLiberty](https://openliberty.io/)
 * [Spinnaker](https://www.spinnaker.io/)
 
 If your company or project is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
