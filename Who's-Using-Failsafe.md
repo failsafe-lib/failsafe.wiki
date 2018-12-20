@@ -1,27 +1,27 @@
+# Companies
+
 * [Allegro Tech](http://allegro.tech/open-source/)
 * [CloudWise](http://www.cloudwise.com)
 * [Didi Chuxing](http://www.xiaojukeji.com/)
 * [Dog AI](https://dog.ai)
-* [Distributed Data Framework](http://codice.org/ddf/)
+* [dotCMS](http://dotcms.com)
 * [Electric Cloud](https://electric-cloud.com/)
 * [Groupon](https://www.groupon.com/)
 * [GRyCAP](http://www.grycap.upv.es)
 * [Hewlett Packard Enterprise](https://www.hpe.com)
-* [IBM OpenLiberty](https://openliberty.io/)
 * [Intuit](https://www.intuit.com/)
 * [LeanCloud](https://leancloud.cn)
 * [LendingClub](https://www.lendingclub.com/) 
 * [Logz.io](https://logz.io/)
-* [MicroProfile Project](https://microprofile.io/)
 * [Nuxeo](http://www.nuxeo.com)
 * [OneOps](http://oneops.com)
 * [Opentable](www.opentable.com)
 * [Paradoxical](http://paradoxical.io/)
+* [Pivotal](https://pivotal.io/)
 * [Paychex Inc.](https://www.paychex.com/)
 * [Rally Health](https://www.rallyhealth.com/)
 * [Sailthru](http://www.sailthru.com/)
 * [Serverless](https://serverless.com/)
-* [Spinnaker](https://www.spinnaker.io/)
 * [Spotify](https://www.spotify.com)
 * [StubbornJava](https://www.stubbornjava.com/)
 * [TouchTunes](http://touchtunes.com/)
@@ -32,4 +32,11 @@
 * [Zalando](https://tech.zalando.com/)
 * [Zanata](http://zanata.org/)
 
-If your company is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
+# Projects
+
+* [Distributed Data Framework](http://codice.org/ddf/)
+* [MicroProfile Project](https://microprofile.io/)
+* [OpenLiberty](https://openliberty.io/)
+* [Spinnaker](https://www.spinnaker.io/)
+
+If your company or project is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
