@@ -4,7 +4,7 @@
 * [Distributed Data Framework](http://codice.org/ddf/)
 * [Divolte Collector](https://divolte.io/)
 * [Eclipse MicroProfile](https://microprofile.io/)
-* [Heimdall](getheimdall.io)
+* [Heimdall](http://getheimdall.io)
 * [IBM OpenLiberty](https://openliberty.io/)
 * [Netflix Spinnaker](https://www.spinnaker.io/)
 * [ONAP](https://www.onap.org)
