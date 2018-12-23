@@ -17,7 +17,7 @@
 
 * [52North](https://www.52north.org)
 * [Allegro Tech](http://allegro.tech/open-source/)
-* [Atomist](atomist.com)
+* [Atomist](http://atomist.com)
 * [Automation Academy](https://automationacademy.com)
 * [Bonitasoft](https://www.bonitasoft.com/)
 * [CloudWise](http://www.cloudwise.com)
@@ -36,7 +36,7 @@
 * [LendingClub](https://www.lendingclub.com/) 
 * [Logz.io](https://logz.io/)
 * [Metatron](https://metatron.app/)
-* [Nexmo](nexmo.com)
+* [Nexmo](http://nexmo.com)
 * [Nuxeo](http://www.nuxeo.com)
 * [UK ONS](https://www.ons.gov.uk/)
 * [UK DSTL](https://www.gov.uk/dstl)
