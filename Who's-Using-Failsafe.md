@@ -58,6 +58,7 @@
 * [Turnitin](http://turnitin.com/)
 * [US LLNL](https://software.llnl.gov)
 * [Vector](https://withvector.com)
+* [Walmart Labs](https://www.walmartlabs.com/)
 * [Wisetime](https://wisetime.io/)
 * [Workshare](https://www.workshare.com/)
 * [Zalando](https://tech.zalando.com/)
