@@ -15,6 +15,8 @@
 
 # Companies / Organizations
 
+* [Adobe](https://www.adobe.com/)
+* [Amazon](https://www.amazon.com/)
 * [52North](https://www.52north.org)
 * [Allegro Tech](http://allegro.tech/open-source/)
 * [Atomist](http://atomist.com)
@@ -36,6 +38,7 @@
 * [LendingClub](https://www.lendingclub.com/) 
 * [Logz.io](https://logz.io/)
 * [Metatron](https://metatron.app/)
+* [Netflix](https://www.netflix.com/)
 * [Nexmo](http://nexmo.com)
 * [Nuxeo](http://www.nuxeo.com)
 * [UK ONS](https://www.ons.gov.uk/)
