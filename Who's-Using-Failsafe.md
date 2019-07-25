@@ -47,7 +47,7 @@
 * [OneOps](http://oneops.com)
 * [Opentable](www.opentable.com)
 * [Oracle](https://www.oracle.com/)
-* [Orange)[http://opensource.orange.com]
+* [Orange](http://opensource.orange.com)
 * [Paradoxical](http://paradoxical.io/)
 * [Pivotal](https://pivotal.io/)
 * [Paychex Inc.](https://www.paychex.com/)
