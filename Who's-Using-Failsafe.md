@@ -56,7 +56,6 @@
 * [TouchTunes](http://touchtunes.com/)
 * [Treasure Data](https://www.treasuredata.com/)
 * [Turnitin](http://turnitin.com/)
-
 * [Vector](https://withvector.com)
 * [Walmart Labs](https://www.walmartlabs.com/)
 * [Wisetime](https://wisetime.io/)
