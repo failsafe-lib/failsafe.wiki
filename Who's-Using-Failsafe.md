@@ -23,7 +23,6 @@
 * [Automation Academy](https://automationacademy.com)
 * [Bonitasoft](https://www.bonitasoft.com/)
 * [CloudWise](http://www.cloudwise.com)
-* [Dansk BiblioteksCenter](http://www.dbc.dk)
 * [Didi Chuxing](http://www.xiaojukeji.com/)
 * [Dog AI](https://dog.ai)
 * [dotCMS](http://dotcms.com)
@@ -41,8 +40,6 @@
 * [Netflix](https://www.netflix.com/)
 * [Nexmo](http://nexmo.com)
 * [Nuxeo](http://www.nuxeo.com)
-* [UK ONS](https://www.ons.gov.uk/)
-* [UK DSTL](https://www.gov.uk/dstl)
 * [O2](https://www.o2.co.uk/)
 * [OneOps](http://oneops.com)
 * [Opentable](www.opentable.com)
@@ -59,12 +56,19 @@
 * [TouchTunes](http://touchtunes.com/)
 * [Treasure Data](https://www.treasuredata.com/)
 * [Turnitin](http://turnitin.com/)
-* [US LLNL](https://software.llnl.gov)
+
 * [Vector](https://withvector.com)
 * [Walmart Labs](https://www.walmartlabs.com/)
 * [Wisetime](https://wisetime.io/)
 * [Workshare](https://www.workshare.com/)
 * [Zalando](https://tech.zalando.com/)
 * [Zanata](http://zanata.org/)
+
+# Government
+
+* [DK DBC](https://www.dbc.dk)
+* [UK ONS](https://www.ons.gov.uk/)
+* [UK DSTL](https://www.gov.uk/dstl)
+* [US LLNL](https://software.llnl.gov)
 
 If your company or project is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
