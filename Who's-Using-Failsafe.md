@@ -1,5 +1,6 @@
 # Projects
 
+* [Airlift](https://github.com/airlift/airlift)
 * [Apache Samza](https://github.com/apache/samza)
 * [Distributed Data Framework](http://codice.org/ddf/)
 * [Divolte Collector](https://divolte.io/)
