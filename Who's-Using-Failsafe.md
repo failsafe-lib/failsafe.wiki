@@ -1,5 +1,4 @@
-If your company or project is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
-
+If your company or project is using and enjoying Failsafe, please add it to this page.
 # Projects
 
 * [Airlift](https://github.com/airlift/airlift)
