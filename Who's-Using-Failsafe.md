@@ -1,3 +1,5 @@
+If your company or project is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
+
 # Projects
 
 * [Airlift](https://github.com/airlift/airlift)
@@ -75,5 +77,3 @@
 * [UK ONS](https://www.ons.gov.uk/)
 * [UK DSTL](https://www.gov.uk/dstl)
 * [US LLNL](https://software.llnl.gov)
-
-If your company or project is using and enjoying Failsafe, please add it to this page (in alphabetical order)!
