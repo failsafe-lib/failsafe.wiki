@@ -5,7 +5,7 @@ It's common to use a `RetryPolicy` and a `CircuitBreaker` together. When you do,
 By default, a `RetryPolicy` will retry on all `Exception` types. But if you configure it to retry on more specific exception types or conditions, then it may not recognize a `CircuitBreakerOpenException` as a failure and may not retry. Ex:
 
 ```java
-// Does not handle CircuitBreakerOpenException
+// Only handles ConnectException, not CircuitBreakerOpenException
 retryPolicy.handle(ConnectException.class);
 ```
 
