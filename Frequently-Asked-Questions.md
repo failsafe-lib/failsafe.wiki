@@ -1,4 +1,4 @@
-### Why is my `CircuitBreakerOpenException` not being retried?
+### Why is `CircuitBreakerOpenException` not being retried?
 
 It's common to use a `RetryPolicy` and a `CircuitBreaker` together. When you do, you may want to make sure that the `RetryPolicy` is configured to retry when `CircuitBreakerOpenException` is thrown.
 
