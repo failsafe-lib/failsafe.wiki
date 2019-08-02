@@ -9,4 +9,4 @@ By default, a `RetryPolicy` will retry on all `Exception` types. But if you conf
 retryPolicy.handle(ConnectException.class);
 ```
 
-If you want to also handle `CircuitBreakerOpenException`, be sure to configure it.
+If you have specific failure handling configuration and also want to handle `CircuitBreakerOpenException`, be sure to configure it.
