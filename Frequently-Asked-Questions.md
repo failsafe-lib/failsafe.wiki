@@ -1,6 +1,6 @@
 ### Does Failsafe create threads internally?
 
-Failsafe requires the use of separate threads for async executions and performing `Timeout` checks. You can supply your own `Scheduler`, `ExecutorService`, or `ScheduledExecutorService` to use via `FailsafeExecutor.with`. Configured executors must have a core pool size or parallelism of at least 2. By default, if none is supplied, Failsafe will use the `ForkJoinPool.commonPool` for performing async executions.
+Failsafe requires the use of separate threads for async executions and performing `Timeout` checks. You can supply your own `Scheduler`, `ExecutorService`, or `ScheduledExecutorService` to use via `FailsafeExecutor.with`. Configured executors must have a core pool size or parallelism of at least 2 in order for `Timeout`s to work. By default, if none is supplied, Failsafe will use the `ForkJoinPool.commonPool` for performing async executions.
 
 If no executor is configured and the `ForkJoinPool.commonPool` has a parallelism of 1 (which occurs when the number of processors is <= 2), Failsafe will create and use an internal `ForkJoinPool` with a parallelism of 2 instead. This is necessary since Failsafe needs to support concurrent execution and `Timeout` checks. This will only be done lazily if needed.
 
