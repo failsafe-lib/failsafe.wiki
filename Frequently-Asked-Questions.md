@@ -1,10 +1,10 @@
 ### Does Failsafe create threads internally?
 
-Failsafe requires the use of separate threads for async executions and performing `Timeout` checks. You can supply your own `Scheduler`, `ExecutorService`, or `ScheduledExecutorService` to use via `FailsafeExecutor.with`. By default, if none is supplied, Failsafe will use the `ForkJoinPool.commonPool` for performing async executions. 
+Failsafe requires the use of separate threads for async executions and performing `Timeout` checks. You can supply your own `Scheduler`, `ExecutorService`, or `ScheduledExecutorService` to use via `FailsafeExecutor.with`. By default, if none is supplied, Failsafe will use the `ForkJoinPool.commonPool` for performing async executions.
 
-If the `ForkJoinPool.commonPool` has a parallelism of 1 (which is the case if the Runtime environment has 2 or less processors), Failsafe with create and use an internal `ForkJoinPool` with a parallelism of 2. This is necessary since Failsafe needs to support concurrent execution and `Timeout` checks.
+If a `ForkJoinPool` being used, either by default or by configuration, and it has a parallelism of 1, Failsafe will create and use an internal `ForkJoinPool` with a parallelism of 2 instead. This is necessary since Failsafe needs to support concurrent execution and `Timeout` checks. This will only be done lazily if needed.
 
-For scheduled tasks, such as retries or timeouts that occur after a delay, a `ScheduledExecutorService` must be configured, else Failsafe with create and use a single threaded `ScheduledExecutorService` internally.
+For scheduled tasks, such as retries or timeouts that occur after a delay, a `ScheduledExecutorService` must be configured, else Failsafe with create and use a single threaded `ScheduledExecutorService` internally. This will also only be done lazily if needed.
 
 ### Why is `CircuitBreakerOpenException` not being retried?
 
