@@ -25,6 +25,7 @@ If your company or project is using and enjoying Failsafe, please add it to this
 * [Atomist](http://atomist.com)
 * [Automation Academy](https://automationacademy.com)
 * [Bonitasoft](https://www.bonitasoft.com/)
+* [Brightcove](https://www.brightcove.com)
 * [CloudWise](http://www.cloudwise.com)
 * [Didi Chuxing](http://www.xiaojukeji.com/)
 * [Dog AI](https://dog.ai)
