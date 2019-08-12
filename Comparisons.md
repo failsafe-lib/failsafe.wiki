@@ -2,8 +2,8 @@
 
 Failsafe is intended to be lightweight and to blend as seamlessly into your code as possible while Hystrix appears a bit more imposing but offers many more features as a result, such as response caching, request collapsing and threadpool management. Generally, Hystrix is more oriented around the execution of remote requests and offers features around that while Failsafe is more general purpose for handling any type of execution and failure. To highlight a few differences:
 
-* Executable logic can be passed to Failsafe as simple lambda expressions, method references, Callables or Runnables. In Hystrix, your executable logic needs to be placed in a [HystrixCommand] implementation.
-* Failsafe supports [retries](https://github.com/jhalterman/failsafe#retries) in addition to circuit breakers.
+* Executable logic can be passed to Failsafe as simple lambda expressions, method references, Suppliers or Runnables. In Hystrix, your executable logic needs to be placed in a [HystrixCommand] implementation.
+* In addition to CircuitBreakers, Failsafe supports retries, timeouts and fallbacks.
 * Asynchronous executions in Failsafe are performed on a user supplied ThreadPool / Scheduler. In Hystrix, asynchronous commands are executed on internally managed thread pools for particular dependencies.
 * In Failsafe, asynchronous executions can be observed via the [event listeners API][event-listeners] and return [Future]. In Hystrix, asynchronous executions can be [observed](http://netflix.github.io/Hystrix/javadoc/com/netflix/hystrix/HystrixCommand.html#observe--) using RxJava [Observables](http://reactivex.io/RxJava/javadoc/rx/Observable.html).
 * Hystrix circuit breakers are time sensitive, recording execution results per second ([by default][num-buckets]) and basing open/close decisions on the last second's results. Failsafe circuit breakers are not time sensitive, basing open/close decisions on the last N (configured) executions, regardless of when they took place.
