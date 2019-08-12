@@ -6,15 +6,21 @@ If no executor is configured and the `ForkJoinPool.commonPool` has a parallelism
 
 For scheduled tasks, such as retries or timeouts that occur after a delay, a `ScheduledExecutorService` must be configured, else Failsafe with create and use a single threaded `ScheduledExecutorService` internally. This executor will only be created if needed, and is shared across all Failsafe instances that don't configure a scheduler.
 
-### Why is `CircuitBreakerOpenException` not being retried?
+### Why is `TimeoutExceededException` not being handled?
 
-It's common to use a `RetryPolicy` and a `CircuitBreaker` together. When you do, you may want to make sure that the `RetryPolicy` is configured to retry when `CircuitBreakerOpenException` is thrown.
+It's common to use a `RetryPolicy` or `Fallback` together with a `Timeout` together. When you do, you may want to make sure that the `RetryPolicy` or `Fallback` are configured to handle `TimeoutExceededException`.
 
-By default, a `RetryPolicy` will retry on all `Exception` types. But if you configure it to retry on more specific exception types or conditions, then it may not recognize a `CircuitBreakerOpenException` as a failure and may not retry. Ex:
+By default, a policy will handle all `Exception` types. But if you configure specific [result or failure handlers][FailurePolicy], then it may not recognize a `TimeoutExceededException` as a failure and will not handle it. Ex:
 
 ```java
 // Only handles ConnectException, not CircuitBreakerOpenException
 retryPolicy.handle(ConnectException.class);
 ```
 
-If you have specific failure handling configuration and also want to handle `CircuitBreakerOpenException`, be sure to configure it.
+If you have specific failure handling configuration and also want to handle `TimeoutExceededException`, be sure to configure it.
+
+### Why is `CircuitBreakerOpenException` not being handled?
+
+As with `TimeoutExceededException` described above, if you configure specific [result or failure handlers][FailurePolicy] you may need to ensure that `CircuitBreakerOpenException` is configured to be handled.
+
+FailurePolicy: https://jodah.net/failsafe/javadoc/net/jodah/failsafe/FailurePolicy.html
