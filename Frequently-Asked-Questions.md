@@ -10,7 +10,7 @@ For scheduled tasks, such as retries or timeouts that occur after a delay, a `Sc
 
 It's common to use a `RetryPolicy` or `Fallback` together with a `Timeout`. When you do, you may want to make sure that the `RetryPolicy` or `Fallback` are configured to handle `TimeoutExceededException`.
 
-By default, a policy will handle all `Exception` types. But if you configure specific [result or failure handlers][FailurePolicy], then it may not recognize a `TimeoutExceededException` as a failure and will not handle it. Ex:
+By default, a policy will handle all `Exception` types. But if you configure specific [result or failure handlers][FailurePolicy], then it may not recognize a `TimeoutExceededException` as a failure and may not handle it. Ex:
 
 ```java
 // Only handles ConnectException, not CircuitBreakerOpenException
