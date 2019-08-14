@@ -73,7 +73,7 @@ If your company or project is using and enjoying Failsafe, please add it to this
 
 # Government
 
-* [DK DBC](https://www.dbc.dk)
-* [UK ONS](https://www.ons.gov.uk/)
-* [UK DSTL](https://www.gov.uk/dstl)
-* [US LLNL](https://software.llnl.gov)
+* [Denmark - DBC](https://www.dbc.dk)
+* [UK - Office for National Statistics](https://www.ons.gov.uk/)
+* [UK - Defence Science and Technology Laboratory](https://www.gov.uk/dstl)
+* [USA - Lawrence Livermore National Laboratory](https://software.llnl.gov)
