@@ -52,7 +52,7 @@ If your company or project is using and enjoying Failsafe, please add it to this
 * [Orange](http://opensource.orange.com)
 * [Paradoxical](http://paradoxical.io/)
 * [Pivotal](https://pivotal.io/)
-* [Paychex Inc.](https://www.paychex.com/)
+* [Paychex](https://www.paychex.com/)
 * [Rally Health](https://www.rallyhealth.com/)
 * [Redhat](https://www.redhat.com)
 * [Sailthru](http://www.sailthru.com/)
